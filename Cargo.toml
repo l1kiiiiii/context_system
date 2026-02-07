@@ -1,0 +1,13 @@
+[package]
+name = "context_system"
+version = "0.3.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.26.0"
+egui = "0.26.0"
+egui_extras = { version = "0.26.0", features = ["all_loaders"] }
+image = { version = "0.24", features = ["jpeg", "png"] }
+rfd = "0.14"
+pdfium-render = "0.8"
+regex = "1.10"
